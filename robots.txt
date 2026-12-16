@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://comprarpeptidosargentina.github.io/sitemap.xml
